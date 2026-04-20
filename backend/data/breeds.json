@@ -1,0 +1,534 @@
+[
+  {
+    "id": "Gir",
+    "name": "Gir",
+    "origin": "Gujarat (Gir forests)",
+    "traits": {
+      "Appearance": "Red to white with large convex forehead and long pendulous ears.",
+      "Horns": "Curved back and downward.",
+      "Body Size": "Medium to Large"
+    },
+    "milk_yield": "1200-1800 kg per lactation",
+    "adaptability": "Highly heat tolerant and disease resistant.",
+    "economic_value": "High (₹ 70,000 - 90,000)",
+    "care_tips": "Requires regular grooming and balanced diet. Vulnerable to tick-borne diseases if not managed."
+  },
+  {
+    "id": "Amritmahal",
+    "name": "Amritmahal",
+    "origin": "Karnataka",
+    "traits": {
+      "Appearance": "Grey with darker face and hindquarters.",
+      "Horns": "Long, sharp, curved backward.",
+      "Body Size": "Medium"
+    },
+    "milk_yield": "500-900 kg per lactation",
+    "adaptability": "Hardy draught breed, heat tolerant.",
+    "economic_value": "Medium (₹ 40,000 - 60,000)",
+    "care_tips": "Needs open grazing; mainly suited for draught work."
+  },
+  {
+    "id": "Ayrshire",
+    "name": "Ayrshire",
+    "origin": "Scotland",
+    "traits": {
+      "Appearance": "Red and white patches.",
+      "Horns": "Upward curved.",
+      "Body Size": "Medium"
+    },
+    "milk_yield": "4000-6000 kg per lactation",
+    "adaptability": "Performs well in moderate climates.",
+    "economic_value": "High (₹ 80,000 - 1,20,000)",
+    "care_tips": "Needs quality feed for high milk yield."
+  },
+  {
+    "id": "Alambadi",
+    "name": "Alambadi",
+    "origin": "Tamil Nadu",
+    "traits": {
+      "Appearance": "Dark grey or black.",
+      "Horns": "Long and backward curved.",
+      "Body Size": "Medium"
+    },
+    "milk_yield": "400-800 kg per lactation",
+    "adaptability": "Strong draught, heat resistant.",
+    "economic_value": "Medium (₹ 35,000 - 55,000)",
+    "care_tips": "Needs grazing land; low milk focus."
+  },
+  {
+    "id": "Banni",
+    "name": "Banni",
+    "origin": "Gujarat (Kutch)",
+    "traits": {
+      "Appearance": "Black with white markings.",
+      "Horns": "Medium curved.",
+      "Body Size": "Medium"
+    },
+    "milk_yield": "1100-1500 kg per lactation",
+    "adaptability": "Highly drought resistant.",
+    "economic_value": "High (₹ 60,000 - 85,000)",
+    "care_tips": "Thrives in arid grazing conditions."
+  },
+  {
+    "id": "Bargur",
+    "name": "Bargur",
+    "origin": "Tamil Nadu",
+    "traits": {
+      "Appearance": "Brown with white spots.",
+      "Horns": "Long, backward curved.",
+      "Body Size": "Small to Medium"
+    },
+    "milk_yield": "350-700 kg per lactation",
+    "adaptability": "Hill adapted, strong legs.",
+    "economic_value": "Medium (₹ 40,000 - 60,000)",
+    "care_tips": "Needs grazing; good for hilly terrain."
+  },
+  {
+    "id": "Bhadawari",
+    "name": "Bhadawari",
+    "origin": "Uttar Pradesh / Madhya Pradesh",
+    "traits": {
+      "Appearance": "Copper colored coat.",
+      "Horns": "Medium curved.",
+      "Body Size": "Medium"
+    },
+    "milk_yield": "1500-2500 kg per lactation",
+    "adaptability": "Heat tolerant buffalo breed.",
+    "economic_value": "High (₹ 80,000 - 1,10,000)",
+    "care_tips": "Balanced feeding improves fat content."
+  },
+  {
+    "id": "Brown_Swiss",
+    "name": "Brown Swiss",
+    "origin": "Switzerland",
+    "traits": {
+      "Appearance": "Light to dark brown.",
+      "Horns": "Short curved.",
+      "Body Size": "Large"
+    },
+    "milk_yield": "5000-7000 kg per lactation",
+    "adaptability": "Good adaptability to varied climates.",
+    "economic_value": "High (₹ 1,00,000+)",
+    "care_tips": "Requires high nutrition for peak yield."
+  },
+  {
+    "id": "Dangi",
+    "name": "Dangi",
+    "origin": "Maharashtra",
+    "traits": {
+      "Appearance": "White with red spots.",
+      "Horns": "Medium curved.",
+      "Body Size": "Medium"
+    },
+    "milk_yield": "400-700 kg per lactation",
+    "adaptability": "Rainy & hilly climate adapted.",
+    "economic_value": "Medium (₹ 40,000 - 60,000)",
+    "care_tips": "Good for wet farming regions."
+  },
+  {
+    "id": "Sahiwal",
+    "name": "Sahiwal",
+    "origin": "Punjab region",
+    "traits": {
+      "Appearance": "Reddish brown coat.",
+      "Horns": "Short stumpy.",
+      "Body Size": "Large"
+    },
+    "milk_yield": "2000-3000 kg per lactation",
+    "adaptability": "Best indigenous dairy breed.",
+    "economic_value": "High (₹ 90,000 - 1,30,000)",
+    "care_tips": "Requires proper hygiene and regular vet checkups."
+  },
+  {
+    "id": "Murrah",
+    "name": "Murrah",
+    "origin": "Haryana",
+    "traits": {
+      "Appearance": "Jet black body.",
+      "Horns": "Tightly curled.",
+      "Body Size": "Large"
+    },
+    "milk_yield": "2500-4000 kg per lactation",
+    "adaptability": "High yielding buffalo.",
+    "economic_value": "High (₹ 1,20,000 - 2,00,000)",
+    "care_tips": "Requires protein-rich diet and daily wallowing."
+  },
+  {
+    "id": "Red_Sindhi",
+    "name": "Red Sindhi",
+    "origin": "Sindh region",
+    "traits": {
+      "Appearance": "Deep red coat.",
+      "Horns": "Short curved.",
+      "Body Size": "Medium"
+    },
+    "milk_yield": "1500-2500 kg per lactation",
+    "adaptability": "Heat tolerant.",
+    "economic_value": "High (₹ 70,000 - 95,000)",
+    "care_tips": "Provide green fodder regularly and ensure proper hydration."
+  },
+  {
+    "id": "Tharparkar",
+    "name": "Tharparkar",
+    "origin": "Rajasthan",
+    "traits": {
+      "Appearance": "White/light grey.",
+      "Horns": "Medium curved.",
+      "Body Size": "Large"
+    },
+    "milk_yield": "1500-2500 kg per lactation",
+    "adaptability": "Drought resistant.",
+    "economic_value": "High (₹ 80,000 - 1,10,000)",
+    "care_tips": "Needs mineral supplementation and adapted to arid conditions."
+  },
+  {
+    "id": "Jersey",
+    "name": "Jersey",
+    "origin": "Jersey Island (UK)",
+    "traits": {
+      "Appearance": "Light brown coat.",
+      "Horns": "Short inward curved.",
+      "Body Size": "Small to Medium"
+    },
+    "milk_yield": "15–25 liters per day",
+    "adaptability": "Performs well in Indian climate.",
+    "economic_value": "High (₹ 80,000 - 1,20,000)",
+    "care_tips": "Needs protein-rich feed and careful monitoring of udder health."
+  },
+  {
+    "id": "Holstein_Friesian",
+    "name": "Holstein Friesian",
+    "origin": "Netherlands / Germany",
+    "traits": {
+      "Appearance": "Black and white markings, large frame.",
+      "Horns": "Short, forward-pointing.",
+      "Body Size": "Large"
+    },
+    "milk_yield": "6000-7000 kg per lactation",
+    "adaptability": "Sensitive to heat, requires intensive management.",
+    "economic_value": "Very High (₹ 70,000 - 1,20,000)",
+    "care_tips": "Highest milk producer. Requires high-quality diet and advanced cooling systems."
+  },
+  {
+    "id": "Hallikar",
+    "name": "Hallikar",
+    "origin": "Karnataka",
+    "traits": {
+      "Appearance": "Grey with long face.",
+      "Horns": "Long backward curved.",
+      "Body Size": "Medium"
+    },
+    "milk_yield": "400-800 kg per lactation",
+    "adaptability": "Excellent draught breed.",
+    "economic_value": "Medium (₹ 40,000 - 60,000)",
+    "care_tips": "Requires open grazing and physical activity."
+  },
+  {
+    "id": "Ongole",
+    "name": "Ongole",
+    "origin": "Andhra Pradesh (Nellore)",
+    "traits": {
+      "Appearance": "White/Grey with large hump and long coffin-shaped head.",
+      "Horns": "Stumpy, short.",
+      "Body Size": "Large"
+    },
+    "milk_yield": "1000-1500 kg per lactation",
+    "adaptability": "Excellent heat tolerance and disease resistance.",
+    "economic_value": "High (₹ 65,000 - 95,000)",
+    "care_tips": "Dual purpose breed. Bulls are very powerful for heavy ploughing."
+  },
+  {
+    "id": "Deoni",
+    "name": "Deoni",
+    "origin": "Maharashtra (Latur region)",
+    "traits": {
+      "Appearance": "White with black spots, drooping ears.",
+      "Horns": "Medium, thick.",
+      "Body Size": "Medium"
+    },
+    "milk_yield": "1100-1200 kg per lactation",
+    "adaptability": "Well adapted to tropical climates.",
+    "economic_value": "Moderate (₹ 50,000 - 75,000)",
+    "care_tips": "Dual purpose breed. Hardy and suitable for semi-intensive management."
+  },
+  {
+    "id": "Guernsey",
+    "name": "Guernsey",
+    "origin": "Guernsey Island (UK)",
+    "traits": {
+      "Appearance": "Fawn and white coat.",
+      "Horns": "Short curved.",
+      "Body Size": "Medium"
+    },
+    "milk_yield": "4000-6000 kg per lactation",
+    "adaptability": "Moderate climate suited.",
+    "economic_value": "High (₹ 90,000 - 1,20,000)",
+    "care_tips": "Needs quality fodder for high butterfat milk."
+  },
+  {
+    "id": "Hariana",
+    "name": "Hariana",
+    "origin": "Haryana",
+    "traits": {
+      "Appearance": "White to light grey.",
+      "Horns": "Short curved.",
+      "Body Size": "Medium to Large"
+    },
+    "milk_yield": "1000-1500 kg per lactation",
+    "adaptability": "Heat tolerant dual-purpose.",
+    "economic_value": "High (₹ 60,000 - 90,000)",
+    "care_tips": "Needs balanced diet for better milk yield."
+  },
+  {
+    "id": "Jaffrabadi",
+    "name": "Jaffrabadi",
+    "origin": "Gujarat",
+    "traits": {
+      "Appearance": "Black massive body.",
+      "Horns": "Heavy drooping.",
+      "Body Size": "Large"
+    },
+    "milk_yield": "2000-3000 kg per lactation",
+    "adaptability": "Heat tolerant buffalo.",
+    "economic_value": "High (₹ 1,00,000 - 1,50,000)",
+    "care_tips": "Needs proper cooling in summer."
+  },
+  {
+    "id": "Kangayam",
+    "name": "Kangayam",
+    "origin": "Tamil Nadu",
+    "traits": {
+      "Appearance": "Grey with strong body.",
+      "Horns": "Long outward curved.",
+      "Body Size": "Medium"
+    },
+    "milk_yield": "500-900 kg per lactation",
+    "adaptability": "Strong draught breed.",
+    "economic_value": "Medium (₹ 50,000 - 70,000)",
+    "care_tips": "Requires grazing and physical activity."
+  },
+  {
+    "id": "Kankrej",
+    "name": "Kankrej",
+    "origin": "Gujarat / Rajasthan",
+    "traits": {
+      "Appearance": "Silver-grey coat.",
+      "Horns": "Lyre-shaped.",
+      "Body Size": "Large"
+    },
+    "milk_yield": "1200-1800 kg per lactation",
+    "adaptability": "Heat resistant dual-purpose.",
+    "economic_value": "High (₹ 70,000 - 1,00,000)",
+    "care_tips": "Needs balanced fodder."
+  },
+  {
+    "id": "Kasargod",
+    "name": "Kasargod Dwarf",
+    "origin": "Kerala",
+    "traits": {
+      "Appearance": "Small black/brown body.",
+      "Horns": "Short.",
+      "Body Size": "Small"
+    },
+    "milk_yield": "300-600 kg per lactation",
+    "adaptability": "Low maintenance.",
+    "economic_value": "Medium (₹ 30,000 - 50,000)",
+    "care_tips": "Suitable for small farmers."
+  },
+  {
+    "id": "Kenkatha",
+    "name": "Kenkatha",
+    "origin": "Uttar Pradesh",
+    "traits": {
+      "Appearance": "Grey small body.",
+      "Horns": "Small curved.",
+      "Body Size": "Small"
+    },
+    "milk_yield": "400-700 kg per lactation",
+    "adaptability": "Hardy breed.",
+    "economic_value": "Medium (₹ 35,000 - 55,000)",
+    "care_tips": "Needs grazing land."
+  },
+  {
+    "id": "Kherigarh",
+    "name": "Kherigarh",
+    "origin": "Uttar Pradesh",
+    "traits": {
+      "Appearance": "White compact body.",
+      "Horns": "Medium curved.",
+      "Body Size": "Small to Medium"
+    },
+    "milk_yield": "700-1000 kg per lactation",
+    "adaptability": "Heat tolerant.",
+    "economic_value": "Medium (₹ 40,000 - 60,000)",
+    "care_tips": "Provide mineral supplements."
+  },
+  {
+    "id": "Khillari",
+    "name": "Khillari",
+    "origin": "Maharashtra",
+    "traits": {
+      "Appearance": "White/grey muscular.",
+      "Horns": "Long pointed.",
+      "Body Size": "Medium"
+    },
+    "milk_yield": "500-900 kg per lactation",
+    "adaptability": "Strong draught breed.",
+    "economic_value": "Medium (₹ 50,000 - 70,000)",
+    "care_tips": "Needs open space and grazing."
+  },
+  {
+    "id": "Krishna_Valley",
+    "name": "Krishna Valley",
+    "origin": "Karnataka / Maharashtra",
+    "traits": {
+      "Appearance": "Grey massive body.",
+      "Horns": "Short curved.",
+      "Body Size": "Large"
+    },
+    "milk_yield": "900-1500 kg per lactation",
+    "adaptability": "Heat tolerant.",
+    "economic_value": "High (₹ 60,000 - 90,000)",
+    "care_tips": "Requires balanced nutrition."
+  },
+  {
+    "id": "Malnad_gidda",
+    "name": "Malnad Gidda",
+    "origin": "Karnataka",
+    "traits": {
+      "Appearance": "Small brown body.",
+      "Horns": "Short curved.",
+      "Body Size": "Small"
+    },
+    "milk_yield": "300-600 kg per lactation",
+    "adaptability": "Low input farming.",
+    "economic_value": "Medium (₹ 25,000 - 45,000)",
+    "care_tips": "Thrives in hilly regions."
+  },
+  {
+    "id": "Mehsana",
+    "name": "Mehsana",
+    "origin": "Gujarat",
+    "traits": {
+      "Appearance": "Black buffalo.",
+      "Horns": "Medium curved.",
+      "Body Size": "Medium"
+    },
+    "milk_yield": "2000-3000 kg per lactation",
+    "adaptability": "Good dairy buffalo.",
+    "economic_value": "High (₹ 1,00,000 - 1,40,000)",
+    "care_tips": "Needs proper cooling & feed."
+  },
+  {
+    "id": "Nagori",
+    "name": "Nagori",
+    "origin": "Rajasthan",
+    "traits": {
+      "Appearance": "White tall body.",
+      "Horns": "Medium curved.",
+      "Body Size": "Large"
+    },
+    "milk_yield": "500-900 kg per lactation",
+    "adaptability": "Excellent draught breed.",
+    "economic_value": "Medium (₹ 50,000 - 70,000)",
+    "care_tips": "Needs grazing & exercise."
+  },
+  {
+    "id": "Nagpuri",
+    "name": "Nagpuri",
+    "origin": "Maharashtra",
+    "traits": {
+      "Appearance": "Black buffalo.",
+      "Horns": "Long sword shaped.",
+      "Body Size": "Medium"
+    },
+    "milk_yield": "1000-1500 kg per lactation",
+    "adaptability": "Heat tolerant.",
+    "economic_value": "High (₹ 80,000 - 1,10,000)",
+    "care_tips": "Needs cooling during summer."
+  },
+  {
+    "id": "Nili_Ravi",
+    "name": "Nili Ravi",
+    "origin": "Punjab",
+    "traits": {
+      "Appearance": "Black with white markings.",
+      "Horns": "Small tightly curled.",
+      "Body Size": "Large"
+    },
+    "milk_yield": "2500-3500 kg per lactation",
+    "adaptability": "High milk fat buffalo.",
+    "economic_value": "High (₹ 1,20,000 - 1,80,000)",
+    "care_tips": "Needs high-quality feed."
+  },
+  {
+    "id": "Rathi",
+    "name": "Rathi",
+    "origin": "Rajasthan",
+    "traits": {
+      "Appearance": "Brown with white patches.",
+      "Horns": "Short curved.",
+      "Body Size": "Medium"
+    },
+    "milk_yield": "1500-2500 kg per lactation",
+    "adaptability": "Good dairy breed.",
+    "economic_value": "High (₹ 70,000 - 1,00,000)",
+    "care_tips": "Balanced mineral diet required."
+  },
+  {
+    "id": "Surti",
+    "name": "Surti",
+    "origin": "Gujarat",
+    "traits": {
+      "Appearance": "Black with white jaw.",
+      "Horns": "Sickle shaped.",
+      "Body Size": "Medium"
+    },
+    "milk_yield": "1500-2500 kg per lactation",
+    "adaptability": "Moderate climate suited.",
+    "economic_value": "High (₹ 90,000 - 1,20,000)",
+    "care_tips": "Needs regular health monitoring."
+  },
+  {
+    "id": "Toda",
+    "name": "Toda",
+    "origin": "Nilgiris (Tamil Nadu)",
+    "traits": {
+      "Appearance": "Black buffalo.",
+      "Horns": "Long wide curved.",
+      "Body Size": "Medium"
+    },
+    "milk_yield": "500-800 kg per lactation",
+    "adaptability": "Hill region adapted.",
+    "economic_value": "Medium (₹ 50,000 - 70,000)",
+    "care_tips": "Thrives in cool climate."
+  },
+  {
+    "id": "Umblachery",
+    "name": "Umblachery",
+    "origin": "Tamil Nadu",
+    "traits": {
+      "Appearance": "Grey small body.",
+      "Horns": "Short curved.",
+      "Body Size": "Small to Medium"
+    },
+    "milk_yield": "500-900 kg per lactation",
+    "adaptability": "Heat tolerant.",
+    "economic_value": "Medium (₹ 45,000 - 65,000)",
+    "care_tips": "Needs grazing & supplements."
+  },
+  {
+    "id": "Vechur",
+    "name": "Vechur",
+    "origin": "Kerala",
+    "traits": {
+      "Appearance": "Small brown body.",
+      "Horns": "Short curved.",
+      "Body Size": "Very Small"
+    },
+    "milk_yield": "300-500 kg per lactation",
+    "adaptability": "Low maintenance dwarf breed.",
+    "economic_value": "Medium (₹ 40,000 - 60,000)",
+    "care_tips": "Ideal for small-scale farmers."
+  }
+]

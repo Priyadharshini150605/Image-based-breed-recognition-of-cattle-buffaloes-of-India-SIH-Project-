@@ -1,0 +1,22 @@
+/* stylelint-disable-next-line at-rule-no-unknown */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-900 antialiased;
+  }
+}
+
+.glass-panel {
+  @apply bg-white/70 backdrop-blur-md border border-white/20 shadow-xl;
+}
+
+.btn-primary {
+  @apply bg-nature-600 text-white px-6 py-2 rounded-full font-medium hover:bg-nature-500 transition-colors shadow-lg hover:shadow-nature-500/30;
+}
+
+.btn-secondary {
+  @apply bg-white text-nature-900 px-6 py-2 rounded-full font-medium border border-nature-100 hover:bg-nature-50 transition-colors;
+}
